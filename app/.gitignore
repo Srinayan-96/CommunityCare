@@ -1,1 +1,10 @@
 /build
+google-services.json
+secrets.properties
+signing.properties
+key.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key

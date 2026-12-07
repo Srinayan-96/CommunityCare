@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "640440321886",
+    "project_id": "communitycare-21cbb",
+    "storage_bucket": "communitycare-21cbb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:640440321886:android:acd3b6cd91bd88425bb1cf",
+        "android_client_info": {
+          "package_name": "com.example.communitycare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgFpafYAWVNLCgZgx5y0zqAwSDzX__Zb8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
